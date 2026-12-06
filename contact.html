@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>聯絡我們｜WLSN</title>
+  <meta name="description" content="查看 WLSN 聯絡資訊狀態與詢問表單介面，歡迎洽詢品牌與選品相關事項。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">WLSN</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="開啟主選單"
+        data-nav-toggle
+      >
+        <span class="nav-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主導覽列" data-site-nav>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">首頁</a></li>
+          <li><a class="nav-link" href="team.html">品牌故事</a></li>
+          <li><a class="nav-link" href="services.html">精品選品</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="contact-hero-title">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">Contact</span>
+        <h1 class="page-title" id="contact-hero-title">Get in Touch</h1>
+        <p class="lead">
+          歡迎透過本頁了解 WLSN 的聯絡管道與詢問表單介面；若有任何商品資訊、品牌合作或其他相關洽詢，待正式收件管道確認後即可即時聯繫。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-info-heading">
+      <div class="container contact-grid">
+        <div class="contact-info-card">
+          <div>
+            <span class="eyebrow">Contact Information</span>
+            <h2 class="section-heading" id="contact-info-heading">品牌聯絡資訊</h2>
+            <p class="lead mt-12">
+              依規劃規範，所有尚未經品牌方核定之聯絡資料均標記為待補狀態，不於頁面中填入任何虛構資訊。
+            </p>
+          </div>
+
+          <dl class="info-list">
+            <div class="info-row">
+              <dt class="info-label">電子郵件</dt>
+              <dd class="info-value"><span class="status-tag">待品牌方提供</span></dd>
+            </div>
+            <div class="info-row">
+              <dt class="info-label">聯絡電話</dt>
+              <dd class="info-value"><span class="status-tag">待品牌方提供</span></dd>
+            </div>
+            <div class="info-row">
+              <dt class="info-label">營業地址</dt>
+              <dd class="info-value"><span class="status-tag">待品牌方提供</span></dd>
+            </div>
+            <div class="info-row">
+              <dt class="info-label">服務時間</dt>
+              <dd class="info-value"><span class="status-tag">待品牌方提供</span></dd>
+            </div>
+          </dl>
+
+          <div>
+            <figure class="media-frame media-frame--3x2">
+              <img
+                src="img/contact-editorial.webp"
+                alt="柔和午後光線下的淺橡木桌面、無印字棉紙卡與霧面深色鋼筆情境概念圖"
+                width="1264"
+                height="848"
+                loading="lazy"
+              >
+            </figure>
+            <p class="media-caption">品牌書寫與聯絡情境概念示意圖</p>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <div class="form-panel-header">
+            <span class="eyebrow">Inquiry Form</span>
+            <h2 class="section-heading">線上詢問表單</h2>
+            <p>
+              本表單目前僅提供前端欄位驗證與展示介面，尚未連接正式後端收件系統。
+            </p>
+          </div>
+
+          <form class="inquiry-form" data-inquiry-form novalidate>
+            <div class="form-field">
+              <label class="form-label" for="inquiry-name">
+                姓名<span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                class="form-control"
+                id="inquiry-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="請輸入您的姓名或稱呼"
+                required
+                aria-describedby="error-name"
+              >
+              <span class="field-error" id="error-name" data-field-error role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="inquiry-email">
+                Email<span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                class="form-control"
+                id="inquiry-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="name@example.com"
+                required
+                aria-describedby="error-email"
+              >
+              <span class="field-error" id="error-email" data-field-error role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="inquiry-subject">
+                詢問主題<span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <select
+                class="form-control"
+                id="inquiry-subject"
+                name="subject"
+                required
+                aria-describedby="error-subject"
+              >
+                <option value="">請選擇詢問主題</option>
+                <option value="product">商品資訊詢問</option>
+                <option value="gifting">禮贈與選品諮詢</option>
+                <option value="partnership">品牌合作洽談</option>
+                <option value="other">其他事項</option>
+              </select>
+              <span class="field-error" id="error-subject" data-field-error role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="inquiry-message">
+                訊息內容<span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                class="form-control"
+                id="inquiry-message"
+                name="message"
+                placeholder="請簡述您想了解的內容或詢問細節"
+                required
+                aria-describedby="error-message"
+              ></textarea>
+              <span class="field-error" id="error-message" data-field-error role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="checkbox-field" for="inquiry-consent">
+                <input
+                  id="inquiry-consent"
+                  name="consent"
+                  type="checkbox"
+                  required
+                  aria-describedby="error-consent"
+                >
+                <span>
+                  我已了解本欄位僅供未來正式聯絡回覆使用；於目前展示階段，資料僅於瀏覽器端驗證，不會實際傳送或儲存。（正式個資條款待品牌方提供）
+                </span>
+              </label>
+              <span class="field-error" id="error-consent" data-field-error role="alert"></span>
+            </div>
+
+            <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+
+            <div>
+              <button class="btn btn-primary" type="submit">驗證並測試送出</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface social-links" aria-labelledby="social-heading">
+      <div class="container">
+        <div class="closing-cta-box">
+          <span class="eyebrow">Official Channels</span>
+          <h2 class="section-heading" id="social-heading">官方社群平台</h2>
+          <p class="lead">
+            WLSN 正式社群帳號與外部連結將於品牌方確認後公開顯示於此區塊，目前不放置未核實的連結或帳號名稱。
+          </p>
+          <span class="status-tag">官方社群連結待品牌方提供</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html">WLSN</a>
+          <p class="footer-tagline">
+            以留白、材質感與低調比例呈現品牌美學的精品生活入口。
+          </p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="index.html">首頁</a></li>
+            <li><a class="footer-link" href="team.html">品牌故事</a></li>
+            <li><a class="footer-link" href="services.html">精品選品</a></li>
+            <li><a class="footer-link" href="contact.html">聯絡我們</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Contact Status</h2>
+          <p class="footer-note">
+            正式電子郵件、電話、營業地址與社群連結待品牌方提供後更新，現階段可先瀏覽聯絡頁面之表單介面。
+          </p>
+          <p class="mt-12">
+            <a class="footer-link" href="contact.html">前往聯絡頁面 →</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© WLSN. 品牌形象企劃網站。</p>
+        <p>所有未確認品牌資訊均依實作規範保留待補標記。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
